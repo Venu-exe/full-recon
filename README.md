@@ -40,6 +40,7 @@ go install github.com/sensepost/gowitness@latest
 ```
 
 Also needed:
+- [Darkmoon](https://github.com/ASCIT31/Dark-Moon) - Open source (GPLv3) autonomous penetration testing platform: 50 specialist agents over MCP driving 50+ offensive tools across web, API, Active Directory, Kubernetes and cloud, self hosted, with a Privacy Gateway that keeps real IPs and credentials off any cloud model.
 - `amass` — install via your package manager (`sudo pacman -S amass` on Arch) or [OWASP Amass releases](https://github.com/owasp-amass/amass)
 - `cloud_enum` — clone from [initstring/cloud_enum](https://github.com/initstring/cloud_enum)
 - `jq` and `curl` — `sudo pacman -S jq curl`
